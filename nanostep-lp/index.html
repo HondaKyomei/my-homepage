@@ -105,8 +105,6 @@
     .tc-f__img > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
     .tc-f__img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,17,19,0) 70%,#0F1113 100%);pointer-events:none}
     .tc-f.rev .tc-f__img::after{background:linear-gradient(270deg,rgba(15,17,19,0) 70%,#0F1113 100%)}
-    .tc-cap{position:absolute;right:14px;bottom:14px;z-index:2;background:var(--accent);color:#140E04;font-weight:700;font-size:13px;letter-spacing:.04em;padding:5px 12px}
-    .tc-f.rev .tc-cap{right:auto;left:14px}
     .tc-f__tx{display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,3.4vw,44px)}
     .tc-no{font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;color:var(--accent)}
     .tc-f__tx h3{margin-top:12px;font-weight:700;font-size:clamp(22px,2.4vw,30px);line-height:1.45;letter-spacing:.04em}
@@ -116,7 +114,6 @@
       .tc-f.rev .tc-f__img{order:0}
       .tc-f__img{min-height:220px}
       .tc-f__img::after{display:none}
-      .tc-cap,.tc-f.rev .tc-cap{left:auto;right:12px;bottom:12px}
       .tc-f__tx h3 br{display:none}
     }
 
@@ -437,19 +434,19 @@
       <p class="tc-lead">撮る・見つける・測る・読み解く。nanoSTEPは、作業台の上の様子を<strong>3Dの位置データ</strong>に変えて、作業を工程ごとに分析します。</p>
       <div class="tc-list">
         <article class="tc-f">
-          <div class="tc-f__img"><img src="../assets/opt/nanostep-record.jpg" width="1600" height="959" loading="lazy" alt="作業台の上に取り付けたカメラの下で、金型部品を磨く手元" style="object-position:50% 40%" /><span class="tc-cap">作業台の上にカメラを1台</span></div>
+          <div class="tc-f__img"><img src="../assets/opt/nanostep-record.jpg" width="1600" height="959" loading="lazy" alt="作業台の上に取り付けたカメラの下で、金型部品を磨く手元" style="object-position:50% 40%" /></div>
           <div class="tc-f__tx"><span class="tc-no">01 — RECORD</span><h3>現場の負担なく<br>導入できる</h3><p>作業台の上にカメラを1台取り付けるだけ。作業する人に機器を付けてもらう必要はありません。映像の処理は現場のエッジ機器で行い、外部に送りません。</p></div>
         </article>
         <article class="tc-f rev">
-          <div class="tc-f__img"><img src="../assets/opt/nanostep-detect.jpg" width="880" height="500" loading="lazy" alt="研磨スティック・ワーク・ウエスをAIが検出し、枠で示した画面" /><span class="tc-cap">手・工具・ワークを検出</span></div>
+          <div class="tc-f__img"><img src="../assets/opt/nanostep-detect.jpg" width="880" height="500" loading="lazy" alt="研磨スティック・ワーク・ウエスをAIが検出し、枠で示した画面" /></div>
           <div class="tc-f__tx"><span class="tc-no">02 — DETECT</span><h3>手の骨格と、<br>工具・ワークを見つける</h3><p>AI検出モデルが、手の骨格と、研磨スティックやワークなどの道具・部品を見分けます。対象の作業に合わせて、検出する物を学習させます。</p></div>
         </article>
         <article class="tc-f">
-          <div class="tc-f__img"><img src="../assets/opt/nanostep-3d.jpg" width="1600" height="633" loading="lazy" alt="手と研磨スティック、ワークの位置を3Dの点群と箱で表示した画面" /><span class="tc-cap">位置を3Dで計測</span></div>
+          <div class="tc-f__img"><img src="../assets/opt/nanostep-3d.jpg" width="1600" height="633" loading="lazy" alt="手と研磨スティック、ワークの位置を3Dの点群と箱で表示した画面" /></div>
           <div class="tc-f__tx"><span class="tc-no">03 — MEASURE</span><h3>手の位置と高さを、<br>3Dで測る</h3><p>3Dカメラで、手や工具がどこにあり、作業台からどれだけ浮いているかを計測します。平面の映像では分からない、押さえ方や角度の違いが見えます。</p></div>
         </article>
         <article class="tc-f rev">
-          <div class="tc-f__img"><img src="../assets/opt/nanostep-dashboard.jpg" width="1600" height="900" loading="lazy" alt="カメラ映像・深度映像・3D空間ビューと、作業の判定・タイムラインを並べた解析画面" style="object-position:0 0" /><span class="tc-cap">工程ごとに分析</span></div>
+          <div class="tc-f__img"><img src="../assets/opt/nanostep-dashboard.jpg" width="1600" height="900" loading="lazy" alt="カメラ映像・深度映像・3D空間ビューと、作業の判定・タイムラインを並べた解析画面" style="object-position:0 0" /></div>
           <div class="tc-f__tx"><span class="tc-no">04 — ANALYZE</span><h3>作業の区切りを認識し、<br>工程ごとに分析</h3><p>位置・加工・確認などの作業の区切りを認識し、工程ごとの時間と手の動きをタイムラインに並べます。お手本との一致度も、工程の順序・リズム・ペースごとに出します。</p></div>
         </article>
       </div>

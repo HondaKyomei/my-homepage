@@ -135,8 +135,6 @@
     .tc-f__img > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
     .tc-f__img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,17,19,0) 70%,#0F1113 100%);pointer-events:none}
     .tc-f.rev .tc-f__img::after{background:linear-gradient(270deg,rgba(15,17,19,0) 70%,#0F1113 100%)}
-    .tc-cap{position:absolute;right:14px;bottom:14px;z-index:2;background:var(--accent);color:#140E04;font-weight:700;font-size:13px;letter-spacing:.04em;padding:5px 12px}
-    .tc-f.rev .tc-cap{right:auto;left:14px}
     .tc-gen{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;padding:24px 22px 56px}
     .tc-gen figure{margin:0;min-width:0}
     .tc-gen img{display:block;width:100%;height:170px;object-fit:cover}
@@ -154,7 +152,6 @@
       .tc-gen{padding:16px 12px 52px;gap:6px}
       .tc-gen img{height:120px}
       .tc-gen figcaption{font-size:10.5px}
-      .tc-cap,.tc-f.rev .tc-cap{left:auto;right:12px;bottom:12px}
       .tc-f__tx h3 br{display:none}
     }
 
@@ -490,7 +487,7 @@
       <p class="tc-lead">AIを組み合わせた画像処理システムだから、インラインのまま、お客様の品質基準に合わせた検出ができます。見つけるだけでなく、<strong>品質基準どおりの合否</strong>まで出します。</p>
       <div class="tc-list">
         <article class="tc-f">
-          <div class="tc-f__img"><img src="../assets/opt/nanoi-defect-detect.jpg" width="1200" height="675" loading="lazy" alt="金属表面の錆をnanoIが検出し、不良の位置を色で示した画像" /><span class="tc-cap">細かな不良も検出</span></div>
+          <div class="tc-f__img"><img src="../assets/opt/nanoi-defect-detect.jpg" width="1200" height="675" loading="lazy" alt="金属表面の錆をnanoIが検出し、不良の位置を色で示した画像" /></div>
           <div class="tc-f__tx"><span class="tc-no">01 — DETECT</span><h3>今の画像検査で<br>拾えない不良も</h3><p>形が一定しない傷・錆・異物も、実際の画像から学習した高感度なモデルで検出します。今の検査の後ろに追加して、取りこぼしだけを拾う使い方もできます。</p></div>
         </article>
         <article class="tc-f rev">
@@ -500,16 +497,15 @@
             <figure><img src="../assets/opt/nanoi-gen-ref.jpg" width="400" height="399" loading="lazy" alt="実際の不良品の撮像画像" /><figcaption>実際の不良</figcaption></figure>
             <span aria-hidden="true">→</span>
             <figure><img src="../assets/opt/nanoi-gen-out.jpg" width="388" height="456" loading="lazy" alt="良品画像に不良を追加して作成した学習用画像" /><figcaption>作成した不良画像</figcaption></figure>
-            <span class="tc-cap">数点の不良から作成</span>
           </div>
           <div class="tc-f__tx"><span class="tc-no">02 — FEW SAMPLES</span><h3>不良品が数点でも、<br>学習データをつくれる</h3><p>実際の不良の形を良品の画像に追加し、学習に必要な枚数まで増やします。どの不良にどこまで使えるかは、PoCで確かめます。</p></div>
         </article>
         <article class="tc-f">
-          <div class="tc-f__img"><img src="../assets/opt/nanoi-inline-cg.jpg" width="1400" height="788" loading="lazy" alt="搬送ラインにカメラと照明を組み込んだ検査装置のイメージ（CG）" /><span class="tc-cap">ラインを止めずに全数検査</span></div>
+          <div class="tc-f__img"><img src="../assets/opt/nanoi-inline-cg.jpg" width="1400" height="788" loading="lazy" alt="搬送ラインにカメラと照明を組み込んだ検査装置のイメージ（CG）" /></div>
           <div class="tc-f__tx"><span class="tc-no">03 — IN-LINE</span><h3>コンパクトに<br>インラインで</h3><p>今ある搬送ラインにカメラと照明を組み込み、現状の設備のまま全数を検査します。OK/NGを設備へ出力し、排出まで連動します。</p></div>
         </article>
         <article class="tc-f rev">
-          <div class="tc-f__img"><img src="../assets/opt/nanosi-gear-detection.jpg" width="1374" height="1145" loading="lazy" alt="歯車の傷・打痕・異物を位置と輪郭で示した判定画面" /><span class="tc-cap">基準どおりに合否</span></div>
+          <div class="tc-f__img"><img src="../assets/opt/nanosi-gear-detection.jpg" width="1374" height="1145" loading="lazy" alt="歯車の傷・打痕・異物を位置と輪郭で示した判定画面" /></div>
           <div class="tc-f__tx"><span class="tc-no">04 — CRITERIA</span><h3>品質基準どおりの<br>合否まで</h3><p>不良を位置と輪郭（面）で出すので、面積・長さ・個数でお客様の品質基準どおりに合否を決められます。判定と画像は全数記録し、あとから見返せます。</p></div>
         </article>
       </div>
