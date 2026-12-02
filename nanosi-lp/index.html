@@ -67,7 +67,6 @@
     .ps-q{margin-top:10px}
     .ps-problems{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
     .ps-problems li{position:relative;padding:24px 24px 22px;border:1px solid var(--line);background:rgba(255,255,255,.015)}
-    .ps-problems li::after{content:"";position:absolute;left:50%;bottom:-33px;width:1px;height:32px;background:linear-gradient(var(--line),var(--accent))}
     .ps-problems .q .q{display:inline-flex;align-items:baseline;gap:6px;font-weight:700;font-size:19px;letter-spacing:.06em;color:var(--ink);padding-bottom:10px;border-bottom:2px solid var(--ink-3)}
     .ps-problems .q b .q b{font-family:var(--en);font-weight:600;font-size:34px;line-height:1;color:var(--ink)}
     .ps-problems h3 h3{margin-top:16px!important}
@@ -361,17 +360,17 @@
       #offer h2 br{display:none}
       .ps-problems h3{font-size:22px;font-weight:700;line-height:1.5;letter-spacing:.04em;color:var(--ink)}
     }
-    /* お悩みカードの中の解決策（PC・スマホとも開閉、最初は閉じる） */
-    .ps-problems li{display:flex;flex-direction:column}
-    .ps-sol{margin-top:auto;padding-top:18px}
-    .ps-sol > summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;list-style:none;padding:12px 16px;border:1px solid var(--accent);color:var(--accent);font-weight:500;font-size:14px;letter-spacing:.12em;transition:background .2s}
-    .ps-sol > summary::-webkit-details-marker{display:none}
-    .ps-sol > summary::after{content:"+";font-family:var(--en);font-size:19px;line-height:1;transition:transform .3s}
-    .ps-sol > summary:hover{background:rgba(214,145,60,.08)}
-    .ps-sol[open] > summary{background:rgba(214,145,60,.1)}
-    .ps-sol[open] > summary::after{transform:rotate(45deg)}
-    .ps-sol__body{padding:16px 16px 4px;border:1px solid var(--accent);border-top:0}
-    .ps-problems .ps-sol h4{font-weight:700;font-size:18px;line-height:1.5;letter-spacing:.04em;color:var(--ink)}
+    /* お悩みカード：「詳しく」を開くと、お悩みの説明と解決策（nanoSTEPなら／nanoIなら）が一緒に出る。PC・スマホとも最初は閉じる */
+    .ps-problems{align-items:start}
+    .ps-more{margin-top:14px}
+    .ps-more > summary{display:inline-flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font-size:13px;letter-spacing:.08em;color:var(--ink-2)}
+    .ps-more > summary::-webkit-details-marker{display:none}
+    .ps-more > summary::after{content:"+";font-family:var(--en);font-size:18px;line-height:1;color:var(--accent);transition:transform .3s}
+    .ps-more > summary:hover,.ps-more[open] > summary{color:var(--ink)}
+    .ps-more[open] > summary::after{transform:rotate(45deg)}
+    .ps-sol{margin-top:16px;padding:16px 18px 6px;border:1px solid rgba(214,145,60,.55)}
+    .ps-sol__tag{display:inline-block;font-weight:500;font-size:13px;letter-spacing:.14em;color:var(--accent)}
+    .ps-problems .ps-sol h4{margin-top:6px;font-weight:700;font-size:18px;line-height:1.5;letter-spacing:.04em;color:var(--ink)}
     .ps-problems .ps-sol p{margin-top:8px}
     .ps-sol a{display:inline-flex;gap:8px;margin:12px 0 10px;font-size:12.5px;letter-spacing:.06em;color:var(--ink);text-decoration:none}
     .ps-sol a::after{content:"→";color:var(--accent);transition:transform .3s}
@@ -453,9 +452,9 @@
       <div class="label"><span class="eyes" aria-hidden="true"><i></i><i></i></span><span class="ni-no">01</span>Problems &amp; Solution<span class="jp">— 困りごとと、その解決</span></div>
       <h2 class="ps-q">画像検査は、もう入っている。<br>それでも残る、3つの困りごと</h2>
       <ol class="ps-problems">
-        <li><span class="q">お悩み<b>1</b></span><h3><span class="pc-only">今の画像検査では、<br>拾えない不良がある</span><span class="sp-only">導入した画像検査が使えない</span></h3><details class="mfold"><summary>詳しく</summary><p><b class="sp-only" style="color:var(--ink);font-weight:500">今の画像検査では、拾えない不良がある。</b>形が毎回ちがう傷・錆・異物は、ルールで決める検査では取りこぼしが出ます。</p></details><details class="ps-sol"><summary>nanoIなら</summary><div class="ps-sol__body"><h4>AIが不良の見え方を学習</h4><p>形が決まらない傷・錆・異物も、実際の画像から学習して見つけます。</p><a href="#tech">検出の仕組みを見る</a></div></details></li>
-        <li><span class="q">お悩み<b>2</b></span><h3><span class="pc-only">ラインに空きがなく、<br>検査装置を後付けできない</span><span class="sp-only">既存生産ラインに検査装置をつけたい</span></h3><details class="mfold"><summary>詳しく</summary><p><b class="sp-only" style="color:var(--ink);font-weight:500">ラインに空きがなく、検査装置を後付けできない。</b>製品を止めて向きをそろえる機構が必要で、今のラインには入りません。</p></details><details class="ps-sol"><summary>nanoIなら</summary><div class="ps-sol__body"><h4>止めずに撮るから、後付けできる</h4><p>位置や向きのばらつきはAIが補正。整列の機構なしでラインに組み込めます。</p><a href="#offer">提供の形を見る</a></div></details></li>
-        <li><span class="q">お悩み<b>3</b></span><h3><span class="pc-only">不良サンプルが少なく、<br>AIを作れないと言われた</span><span class="sp-only">不良サンプルが少ない</span></h3><details class="mfold"><summary>詳しく</summary><p><b class="sp-only" style="color:var(--ink);font-weight:500">不良サンプルが少なく、AIを作れないと言われた。</b>不良が少ない良いラインほど、学習用の不良画像が集まりません。</p></details><details class="ps-sol"><summary>nanoIなら</summary><div class="ps-sol__body"><h4>数点の不良から学習データを作る</h4><p>実際の不良の形を良品画像に足し、学習に必要な枚数まで増やします。</p><a href="#tech">学習データの作り方を見る</a></div></details></li>
+        <li><span class="q">お悩み<b>1</b></span><h3><span class="pc-only">今の画像検査では、<br>拾えない不良がある</span><span class="sp-only">導入した画像検査が使えない</span></h3><details class="ps-more"><summary>詳しく</summary><p><b class="sp-only" style="color:var(--ink);font-weight:500">今の画像検査では、拾えない不良がある。</b>形が毎回ちがう傷・錆・異物は、ルールで決める検査では取りこぼしが出ます。</p><div class="ps-sol"><span class="ps-sol__tag">nanoIなら</span><h4>AIが不良の見え方を学習</h4><p>形が決まらない傷・錆・異物も、実際の画像から学習して見つけます。</p><a href="#tech">検出の仕組みを見る</a></div></details></li>
+        <li><span class="q">お悩み<b>2</b></span><h3><span class="pc-only">ラインに空きがなく、<br>検査装置を後付けできない</span><span class="sp-only">既存生産ラインに検査装置をつけたい</span></h3><details class="ps-more"><summary>詳しく</summary><p><b class="sp-only" style="color:var(--ink);font-weight:500">ラインに空きがなく、検査装置を後付けできない。</b>製品を止めて向きをそろえる機構が必要で、今のラインには入りません。</p><div class="ps-sol"><span class="ps-sol__tag">nanoIなら</span><h4>止めずに撮るから、後付けできる</h4><p>位置や向きのばらつきはAIが補正。整列の機構なしでラインに組み込めます。</p><a href="#offer">提供の形を見る</a></div></details></li>
+        <li><span class="q">お悩み<b>3</b></span><h3><span class="pc-only">不良サンプルが少なく、<br>AIを作れないと言われた</span><span class="sp-only">不良サンプルが少ない</span></h3><details class="ps-more"><summary>詳しく</summary><p><b class="sp-only" style="color:var(--ink);font-weight:500">不良サンプルが少なく、AIを作れないと言われた。</b>不良が少ない良いラインほど、学習用の不良画像が集まりません。</p><div class="ps-sol"><span class="ps-sol__tag">nanoIなら</span><h4>数点の不良から学習データを作る</h4><p>実際の不良の形を良品画像に足し、学習に必要な枚数まで増やします。</p><a href="#tech">学習データの作り方を見る</a></div></details></li>
       </ol>
 
       <div class="ps-turn" aria-hidden="true"><span></span><b>nanoIなら</b><span></span></div>
